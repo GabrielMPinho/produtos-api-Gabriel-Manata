@@ -17,3 +17,8 @@ app.use((err, req, res, next) => {
 app.listen(3000, () => {
     console.log("Servidor rodando em http://localhost:3000");
 });
+
+
+const produtosRoutes = require("./routes/produtos");
+
+app.use("/api/v1/produtos", produtosRoutes);
