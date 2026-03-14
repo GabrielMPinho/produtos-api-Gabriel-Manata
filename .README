@@ -31,9 +31,8 @@ http://localhost:3000
 
 | Método | Rota | Descrição |
 |------|------|------|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-
+| GET | /api/v1/produtos | Lista todos os produtos |
+| GET | /api/v1/produtos/:id | Busca produto por id |
+| POST | /api/v1/produtos | Cria um novo produto |
+| PUT | /api/v1/produtos/:id | Atualiza um produto |
+| DELETE | /api/v1/produtos/:id | Remove um produto |
