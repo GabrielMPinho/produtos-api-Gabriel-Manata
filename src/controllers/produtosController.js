@@ -39,7 +39,25 @@ function criar(req, res) {
 }
 
 function atualizar(req, res) {
-    // TODO
+        const id = parseInt(req.params.id);
+
+    const index = produtos.findIndex(p => p.id === id);
+
+    if (index === -1) {
+        return res.status(404).json({ erro: "Produto não encontrado" });
+    }
+
+    const { nome, preco, ativo } = req.body;
+
+    produtos[index] = {
+        ...produtos[index],
+        nome,
+        preco,
+        ativo,
+        atualizado_em: new Date()
+    };
+
+    res.status(200).json(produtos[index]);
 }
 
 function remover(req, res) {
