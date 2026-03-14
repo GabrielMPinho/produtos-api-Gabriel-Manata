@@ -17,7 +17,25 @@ function buscarPorId(req, res) {
 }
 
 function criar(req, res) {
-    // TODO
+        const { nome, preco } = req.body;
+
+    if (!nome || preco === undefined) {
+        return res.status(400).json({ erro: "Campos obrigatórios: nome e preco" });
+    }
+
+    const novoProduto = {
+        id: nextId++,
+        nome,
+        preco,
+        criado_em: new Date(),
+        atualizado_em: new Date(),
+        ativo: true
+    };
+
+    produtos.push(novoProduto);
+
+    res.status(201).json(novoProduto);
+
 }
 
 function atualizar(req, res) {
