@@ -1,0 +1,39 @@
+
+Aluno: Gabriel Manata de Pinho  
+Matrícula: 202502924747
+
+
+Este projeto consiste em uma **API REST para gerenciamento de produtos**, desenvolvida utilizando **Node.js e Express**
+
+## Como executar o projeto
+
+### 1. Instalar as dependências
+No terminal, dentro da pasta do projeto:
+
+npm install
+
+
+### 2. Executar a aplicação
+
+node src/app.js
+
+
+### 3. Porta utilizada
+
+A aplicação será executada em:
+
+http://localhost:3000
+
+
+---
+
+## Endpoints da API
+
+| Método | Rota | Descrição |
+|------|------|------|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
